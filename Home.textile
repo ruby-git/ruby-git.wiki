@@ -1,1 +1,5 @@
-Welcome to the ruby-git wiki!
+You can install Ruby/Git like this:
+
+<pre class="console">
+sudo gem install schacon-git --source=http://gems.github.com
+</pre>
