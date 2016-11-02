@@ -1,9 +1,8 @@
 You can install Ruby/Git like this:
 
-<pre class="console">
+```console
 sudo gem install schacon-git --source=http://gems.github.com
-</pre>
-
+```
 Since there were two major projects that provided this functionality (Grit and Ruby/Git), Tom and I have merged our efforts into a single library to rule them all.
 "Grit":http://github.com/schacon/grit
 is where I'm spending my development cycles these days and is the one being actively maintained.  
